@@ -3,6 +3,6 @@
         "spiral/goridge": "^2.1"
     },
     "require-dev": {
-        "phpunit/phpunit": "^8"
+        "phpunit/phpunit": "^12"
     }
 }
